@@ -66,8 +66,8 @@ A comprehensive Destiny 2 fashion and style platform built for Guardians who lov
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/transmog-temple.git
-   cd transmog-temple
+   git clone https://github.com/abdellaziz-ali/Transmog.git
+   cd Transmog
    ```
 
 2. **Install dependencies**
@@ -83,7 +83,7 @@ A comprehensive Destiny 2 fashion and style platform built for Guardians who lov
    Fill in your environment variables:
    ```env
    BUNGIE_API_KEY=your_bungie_api_key
-   MONGODB_URI=mongodb://localhost:27017/transmog-temple
+   MONGODB_URI=mongodb+srv://your-mongodb-connection-string
    NEXTAUTH_SECRET=your_nextauth_secret
    NEXTAUTH_URL=http://localhost:3000
    ```
